@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: rgba(8, 110, 243, 0.89);
+    color: white;
+    border: 5px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 150px;
+}
+.logo {
+    margin: -8px;
+    margin-left: 5px;
+    display: flex;
+    float: left;
+    width: 22%;
+    margin-right: 50px;
+}
+.cabeca {
+h1 {
+    color: white;
+}
+h3 {
+    color: white;
+}
+.autor{
+    color: white;
+    display: flex;
+    
+}
+} 
+.botoes {
+  margin-left: 20px;
+  margin-top: 20px; 
+  margin-bottom: 5px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  background-color: #053263; 
+  padding: 5px 20px;      
+  border-radius: 30px;      
+  cursor: pointer;         
+}
+.botoes:hover {
+box-shadow: 5px 5px 5px #000;    
+} 
+.botoes2{
+  margin-left: 200px;
+  margin-top: 20px; 
+  margin-bottom: 5px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  background-color: #eef1f5; 
+  color: white;
+  padding: 5px 20px;      
+  border-radius: 30px;      
+  cursor: pointer;         
+}
+.botoes2:hover {
+box-shadow: 5px 5px 5px #000;  
+}
+.menus a{
+    color: white;
+    font-size: 25px;
+    font: bold;
+    text-decoration: none;
+    align-items: flex-end;
+    margin-right: 20px;
+}
+.videos {
+   margin-top: 50px;
+   margin-left: 50px;
+   display: flex;
+   justify-content: space-around;
+   
+}
+.imgs {
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+}
+.mapa {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.subtitulos {
+    text-decoration: none;
+    margin-right: 50px;
+}
+.subtitles{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
